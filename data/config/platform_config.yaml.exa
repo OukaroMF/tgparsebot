@@ -11,3 +11,11 @@ platforms:
   bilibili:
     disable_parser_proxy: true
     disable_downloader_proxy: true
+  niconico:
+    # 有地区限制, 解析和下载都需要日本代理; user_session 用于高画质视频与静画原图
+    parser_proxies:
+      - socks5://127.0.0.1:7891
+    downloader_proxies:
+      - socks5://127.0.0.1:7891
+    cookies:
+      - user_session=user_session_xxxx

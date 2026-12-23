@@ -2,7 +2,7 @@ name: parse_hub_bot
 
 services:
   bot:
-    image: ghcr.io/z-mio/parse_hub_bot:latest
+    image: ghcr.io/oukaromf/tgparsebot:latest
     restart: unless-stopped
     env_file:
       - .env
